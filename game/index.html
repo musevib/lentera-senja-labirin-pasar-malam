@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lentera Senja — Labirin Pasar Malam</title>
+<style>
+  html, body {
+    margin: 0;
+    padding: 0;
+    background: #1c1026;
+    color: #ffeeda;
+    font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+  }
+  main {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    padding: 14px;
+    box-sizing: border-box;
+  }
+  canvas {
+    width: min(1280px, 98vw);
+    height: auto;
+    border-radius: 10px;
+    box-shadow: 0 12px 44px rgba(0, 0, 0, 0.55);
+    cursor: pointer;
+  }
+  p.hint {
+    margin: 0;
+    font-size: 14px;
+    color: #cdb6a4;
+    text-align: center;
+  }
+</style>
+</head>
+<body>
+<main>
+  <canvas id="game" width="1280" height="720"></canvas>
+  <p class="hint">Gerak dengan WASD / tombol panah, atau klik petak tujuan. Temukan kunci emas, buka gerbang, capai pintu keluar hijau sebelum waktu habis.</p>
+</main>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
